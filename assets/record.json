@@ -1,5 +1,24 @@
 [
   {
+    "name": "rate-limiter",
+    "url": "https://github.com/agnivachat17/rate-limiter",
+    "desc": "Rate Limiter using Python, FastAPI and Redis",
+    "built": "2026-11-24",
+    "pushed": "2026-11-24",
+    "displaced": 0,
+    "commits": 1,
+    "dates": [
+      "2026-11-24"
+    ],
+    "langs": [
+      [
+        "Python",
+        2979
+      ]
+    ],
+    "stars": 0
+  },
+  {
     "name": "auto-file-compressor",
     "url": "https://github.com/agnivachat17/auto-file-compressor",
     "desc": "Real-time local file compression automation tool built with Python.",
